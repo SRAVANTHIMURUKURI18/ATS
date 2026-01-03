@@ -17,7 +17,7 @@ ALLOWED_EXTENSIONS = {"pdf"}
 MAX_CONTENT_LENGTH = 10 * 1024 * 1024  # 10 MB
 
 # Hardcoded API key (for local testing only)
-API_KEY = "AIzaSyALzDDt542muijzWrqpKe2VqGxakcbiy74"
+API_KEY = "API_Key"
 client = genai.Client(api_key=API_KEY)
 
 app = Flask(__name__)
